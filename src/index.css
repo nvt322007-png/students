@@ -1,25 +1,38 @@
 :root {
-  font-family: Inter, "Segoe UI", Arial, sans-serif;
-  color: #18212f;
+  font-family: "Segoe UI", sans-serif;
+  color: #202938;
   background: #f5f7fb;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-weight: 400;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
-  margin: 0;
   min-width: 320px;
   min-height: 100vh;
+  margin: 0;
   background:
-    radial-gradient(circle at 12% 8%, rgba(99, 102, 241, 0.08), transparent 26rem),
+    radial-gradient(ellipse at 50% 0, rgba(224, 231, 255, 0.45), transparent 34rem),
     #f5f7fb;
 }
 
-button, input, textarea { font: inherit; }
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
 
-button:focus-visible {
-  outline: 3px solid rgba(79, 70, 229, 0.24);
-  outline-offset: 3px;
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(99, 102, 241, 0.24);
+  outline-offset: 2px;
 }
